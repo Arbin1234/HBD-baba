@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090909">
+<title>Happy Birthday, Dad ❤️</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&display=swap');
+:root{--gold:#d8b56d;--gold2:#f4dfaa;--cream:#f7f0e3;--ink:#090909;--muted:#b9ad99}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ink);color:var(--cream);font-family:'DM Sans',sans-serif;overflow-x:hidden}button{font:inherit;cursor:pointer}.serif{font-family:'Cormorant Garamond',serif}.script{font-family:'Great Vibes',cursive;color:var(--gold2)}.gold{color:var(--gold2)}
+#intro{position:fixed;inset:0;z-index:20;display:grid;place-items:center;text-align:center;padding:24px;background:radial-gradient(ellipse at 50% 45%,#302514 0,#100e0b 42%,#050505 100%);transition:opacity 1s,visibility 1s}#intro.hide{opacity:0;visibility:hidden}.intro-inner{max-width:760px;position:relative;z-index:2}.eyebrow{letter-spacing:.35em;text-transform:uppercase;color:var(--gold);font-size:.7rem}.intro-title{font:600 clamp(3.5rem,10vw,7.5rem)/.95 'Cormorant Garamond',serif;margin:22px 0;color:var(--gold2);text-shadow:0 0 35px #d8b56d55}.intro-sub{color:#d2c5af;letter-spacing:.08em;margin:25px 0 35px}.btn{border:1px solid var(--gold);background:linear-gradient(135deg,#f3dfaa,#b98c42);color:#17120a;padding:14px 25px;border-radius:40px;font-weight:700;letter-spacing:.04em;box-shadow:0 8px 30px #d8b56d22;transition:.3s}.btn:hover{transform:translateY(-3px);box-shadow:0 12px 35px #d8b56d55}.outline{background:transparent;color:var(--gold2)}.particles{position:absolute;inset:0;overflow:hidden;pointer-events:none}.particle{position:absolute;width:3px;height:3px;border-radius:50%;background:var(--gold2);box-shadow:0 0 12px 3px #d8b56d88;animation:float linear infinite;opacity:.7}@keyframes float{from{transform:translateY(105vh) scale(.5);opacity:0}15%{opacity:.8}to{transform:translateY(-10vh) scale(1.4);opacity:0}}
+nav{position:absolute;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:25px 7%;z-index:3}.brand{font:600 1.3rem 'Cormorant Garamond',serif;letter-spacing:.12em;color:var(--gold2)}nav a{color:#d8cdbb;text-decoration:none;font-size:.78rem;margin-left:22px}nav a:hover{color:var(--gold2)}
+.hero{min-height:100vh;display:grid;place-items:center;text-align:center;padding:140px 22px 90px;position:relative;background:radial-gradient(ellipse at 50% 20%,#2b2112 0,transparent 48%),linear-gradient(#090909,#100e0a)}.hero:after{content:"";position:absolute;inset:30px;border:1px solid #d8b56d35;pointer-events:none}.hero-content{max-width:900px;position:relative;z-index:1}.hero h1{font:600 clamp(3rem,8vw,6.5rem)/.94 'Cormorant Garamond',serif;margin:24px 0;color:var(--gold2)}.hero p{max-width:650px;margin:25px auto;color:#c9bdab;line-height:1.9;font-size:1rem}.hero .script{font-size:clamp(2.5rem,6vw,4rem)}.scroll{margin-top:55px;color:var(--gold);font-size:.7rem;letter-spacing:.25em;text-transform:uppercase}
+section{padding:105px 7%;position:relative}.section-head{text-align:center;margin:0 auto 55px;max-width:700px}.section-head .eyebrow{margin-bottom:14px}.section-head h2{font:600 clamp(2.7rem,6vw,4.6rem)/1 'Cormorant Garamond',serif;color:var(--gold2);margin:0 0 18px}.section-head p{color:var(--muted);line-height:1.8}.story{background:#f4eddf;color:#241d13}.story .section-head h2{color:#8e682e}.story .section-head p{color:#766a57}.message-card{max-width:900px;margin:auto;padding:clamp(28px,6vw,65px);background:#fffaf0;border:1px solid #d8bd86;box-shadow:0 20px 70px #4a35131c;text-align:center;position:relative}.message-card:before,.message-card:after{content:"✦";position:absolute;color:#bd9652;font-size:1.3rem}.message-card:before{top:18px;left:22px}.message-card:after{bottom:18px;right:22px}.message-card p{font:500 clamp(1.2rem,2.4vw,1.65rem)/1.8 'Cormorant Garamond',serif;color:#51432e}.message-card .sign{font:2.8rem 'Great Vibes',cursive;color:#a47b38;margin-top:25px}
+.gallery{background:#100e0a}.gallery-grid{max-width:1100px;margin:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.photo{height:330px;border:1px solid #b58d4c;padding:7px;background:#1a1711;overflow:hidden;position:relative}.photo img{width:100%;height:100%;object-fit:cover;display:block;filter:sepia(.12);transition:transform .6s,filter .6s}.photo:hover img{transform:scale(1.06);filter:sepia(0)}.photo span{position:absolute;bottom:14px;left:18px;background:#080705bb;padding:8px 12px;color:var(--gold2);font:1.2rem 'Cormorant Garamond',serif}.gallery-note{text-align:center;color:#8f826c;font-size:.8rem;margin-top:20px}
+.memories{background:linear-gradient(180deg,#17130c,#090909)}.timeline{max-width:850px;margin:auto;position:relative}.timeline:before{content:"";position:absolute;left:22px;top:0;bottom:0;width:1px;background:linear-gradient(var(--gold),#5a4524,transparent)}.memory{position:relative;padding:0 0 35px 65px}.memory:before{content:"";position:absolute;left:15px;top:7px;width:15px;height:15px;border-radius:50%;background:var(--gold2);box-shadow:0 0 18px #d8b56d99}.memory-card{border:1px solid #8c6a354d;background:#ffffff06;padding:24px 28px;border-radius:4px}.memory-card h3{font:600 1.8rem 'Cormorant Garamond',serif;color:var(--gold2);margin:0 0 8px}.memory-card p{color:#b9ad99;line-height:1.7;margin:0}
+.celebrate{background:radial-gradient(ellipse at center,#2b2112,#090909 70%);text-align:center;overflow:hidden}.cake-wrap{margin:30px auto 35px;width:180px;height:180px;position:relative;display:grid;place-items:center}.cake{font-size:7rem;filter:drop-shadow(0 10px 25px #d8b56d33);animation:bob 3s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-9px)}}.flame{position:absolute;top:6px;left:50%;transform:translateX(-50%);font-size:1.5rem;animation:flicker .6s infinite alternate}@keyframes flicker{to{transform:translateX(-50%) scale(.8);opacity:.7}}.celebrate p{color:#c7b99f;line-height:1.8;max-width:600px;margin:0 auto 25px}.celebrate-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}.letter{background:#eee4d1;color:#2d2519}.letter .section-head h2{color:#87632e}.letter-paper{max-width:850px;margin:auto;padding:clamp(30px,6vw,65px);background:#fffaf0;border:1px solid #d4bd91;box-shadow:0 20px 60px #35250f20;transform:rotate(-.4deg)}.letter-paper p{font:italic 1.35rem/1.9 'Cormorant Garamond',serif;color:#554630}.letter-paper .dear{font:2.5rem 'Great Vibes',cursive;color:#a17a3e}
+footer{padding:100px 22px 70px;text-align:center;background:#080807;border-top:1px solid #d8b56d30}footer h2{font:600 clamp(2.2rem,5vw,4rem)/1.1 'Cormorant Garamond',serif;color:var(--gold2);max-width:900px;margin:0 auto 25px}footer p{color:#b9ad99}.heart{display:inline-block;color:#e4bd70;font-size:3rem;animation:heartbeat 1.2s infinite;filter:drop-shadow(0 0 15px #d8b56d88)}@keyframes heartbeat{0%,100%{transform:scale(1)}15%{transform:scale(1.2)}30%{transform:scale(1)}45%{transform:scale(1.15)}}
+#confetti{position:fixed;inset:0;pointer-events:none;z-index:15;overflow:hidden}.confetti-piece{position:absolute;top:-20px;width:8px;height:13px;animation:fall 3.5s linear forwards}@keyframes fall{to{transform:translateY(110vh) rotate(800deg);opacity:0}}
+.music{position:fixed;right:20px;bottom:20px;z-index:10;border:1px solid #b58d4c;background:#17130de8;color:var(--gold2);border-radius:50px;padding:12px 16px;font-size:.8rem}
+.reveal{opacity:0;transform:translateY(25px);transition:opacity .8s,transform .8s}.reveal.visible{opacity:1;transform:none}
+@media(max-width:760px){nav{padding:20px 6%}nav .links{display:none}.hero{padding-top:120px}.gallery-grid{grid-template-columns:repeat(2,1fr)}.photo{height:240px}section{padding:80px 6%}}
+@media(max-width:480px){.gallery-grid{grid-template-columns:1fr}.photo{height:310px}.hero:after{inset:12px}.memory{padding-left:50px}.timeline:before{left:17px}.memory:before{left:10px}.memory-card{padding:20px}}
+</style>
+</head>
+<body>
+<div id="intro">
+  <div class="particles" id="introParticles"></div>
+  <div class="intro-inner">
+    <div class="eyebrow">A little surprise, made with love</div>
+    <div class="intro-title">Happy Birthday,<br>Baba! <span>❤️</span></div>
+    <p class="intro-sub">For the man who means the world to me.</p>
+    <button class="btn" id="openBtn">Open Your Surprise 🎁</button>
+  </div>
+</div>
+<div id="confetti"></div>
+<nav><div class="brand">FOR MY HERO ✦</div><div class="links"><a href="#home">Home</a><a href="#message">A Message</a><a href="#gallery">Memories</a><a href="#letter">Letter</a></div></nav>
+<main>
+<header class="hero" id="home">
+ <div class="hero-content">
+  <div class="eyebrow">Today is all about you</div>
+  <div class="script">With all my love…</div>
+  <h1>HAPPY BIRTHDAY<br>TO THE WORLD'S<br>BEST FATHER <span class="gold">❤️</span></h1>
+  <p>To my first hero, my greatest teacher, and the heart of our family. Today we celebrate you, Dad.</p>
+  <a class="btn" href="#message" style="display:inline-block;text-decoration:none">Celebrate You ↓</a>
+  <div class="scroll">Scroll to discover your surprise</div>
+ </div>
+</header>
+<section class="story" id="message">
+ <div class="section-head reveal"><div class="eyebrow">A message from my heart</div><h2>For You, Dad</h2><p>Some feelings are too big for words, but today I want to try.</p></div>
+ <div class="message-card reveal"><p>Dear Dad, you are my biggest inspiration, my strongest support and my real-life hero. Thank you for every sacrifice, every lesson, every smile and every moment you have given me. I may not say it every day, but I am truly blessed to have you as my father. Your love and guidance mean everything to me. May your life always be filled with happiness, good health, peace and endless blessings. I LOVE YOU, DAD! ❤️</p><div class="sign">With love, always</div></div>
+</section>
+<section class="gallery" id="gallery">
+ <div class="section-head reveal"><div class="eyebrow">Moments we treasure</div><h2>Our Beautiful Memories</h2><p>Every picture holds a story. Replace these sample photos with your favourite family moments.</p></div>
+ <div class="gallery-grid reveal">
+  <figure class="photo"><img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=900&q=85" alt="Family spending time together"><span>Our family</span></figure>
+  <figure class="photo"><img src="https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?auto=format&fit=crop&w=900&q=85" alt="Family outdoors"><span>Little adventures</span></figure>
+  <figure class="photo"><img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=900&q=85" alt="Family celebration"><span>Happy moments</span></figure>
+  <figure class="photo"><img src="https://images.unsplash.com/photo-1511988617509-a57c8a288659?auto=format&fit=crop&w=900&q=85" alt="Friends and family"><span>Together is home</span></figure>
+  <figure class="photo"><img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=900&q=85" alt="A precious family memory"><span>Forever grateful</span></figure>
+  <figure class="photo"><img src="https://images.unsplash.com/photo-1529636798458-92182e662485?auto=format&fit=crop&w=900&q=85" alt="Celebration"><span>More memories to come</span></figure>
+ </div>
+ <p class="gallery-note">Tip: Put your photos in an <b>images</b> folder and change the image paths to images/photo1.jpg, images/photo2.jpg, and so on.</p>
+</section>
+<section class="memories">
+ <div class="section-head reveal"><div class="eyebrow">A lifetime of love</div><h2>Our Beautiful Memories</h2><p>Thank you for being part of every chapter of my story.</p></div>
+ <div class="timeline">
+  <article class="memory reveal"><div class="memory-card"><h3>Childhood Memories</h3><p>The little moments, your gentle care, and the way you made the world feel safe. Those memories will stay with me forever.</p></div></article>
+  <article class="memory reveal"><div class="memory-card"><h3>Family Moments</h3><p>Your presence brings us together. The laughter around our home is one of life's greatest gifts.</p></div></article>
+  <article class="memory reveal"><div class="memory-card"><h3>Your Guidance</h3><p>You taught me to be strong, kind, and honest. Your lessons continue to guide me every day.</p></div></article>
+  <article class="memory reveal"><div class="memory-card"><h3>Special Celebrations</h3><p>Every celebration becomes brighter when you are there. Here's to making many more memories together.</p></div></article>
+  <article class="memory reveal"><div class="memory-card"><h3>Unforgettable Moments</h3><p>There are countless reasons I am grateful for you. The best memories are still waiting for us.</p></div></article>
+ </div>
+</section>
+<section class="celebrate">
+ <div class="section-head reveal"><div class="eyebrow">Make a wish</div><h2>It's Your Special Day!</h2><p>One more year of wisdom, love, laughter, and beautiful memories. May every wish in your heart come true.</p></div>
+ <div class="cake-wrap reveal"><div class="flame">🔥</div><div class="cake">🎂</div></div>
+ <div class="celebrate-actions"><button class="btn" id="wishBtn">Make a Wish ✨</button><button class="btn outline" id="musicBtn">♫ Play Birthday Music</button></div>
+ <p id="wishText" style="margin-top:22px;min-height:28px"></p>
+ <audio id="birthdayAudio" loop preload="none"><source src="https://cdn.pixabay.com/audio/2022/03/15/audio_783a7e6f3b.mp3" type="audio/mpeg"></audio>
+</section>
+<section class="letter" id="letter">
+ <div class="section-head reveal"><div class="eyebrow">A few words I want you to keep</div><h2>A Letter For My Hero</h2><p>From your child, with endless love.</p></div>
+ <div class="letter-paper reveal">
+  <div class="dear">Dear Baba,</div>
+  <p>There are so many things I want to thank you for. Thank you for working hard, for standing beside our family, for guiding me when I feel lost, and for believing in me even when I doubt myself.</p>
+  <p>I know that not every sacrifice you have made can be seen, and not every worry you have carried has been spoken. But I want you to know that I notice, I appreciate, and I will always be grateful.</p>
+  <p>You have shown me that love is not only found in words, but in actions, patience, and being there when it matters most. I hope I can make you proud, just as you have made my life richer simply by being my father.</p>
+  <p>On your birthday, I wish you good health, peace of mind, happiness, and countless reasons to smile. You deserve all the beautiful things life has to offer.</p>
+  <p>Happy Birthday, Baba. I love you more than words can ever say.</p>
+  <div class="dear">Forever your child ❤️</div>
+ </div>
+</section>
+</main>
+<footer>
+ <div class="eyebrow">A promise that will never change</div>
+ <h2>NO MATTER HOW OLD I GROW, I WILL ALWAYS BE YOUR LITTLE CHILD. ❤️</h2>
+ <p>Happy Birthday, Baba! You are my forever hero.</p>
+ <div class="heart">♥</div>
+ <p style="font-size:.75rem;letter-spacing:.12em;margin-top:35px">MADE WITH LOVE, JUST FOR YOU</p>
+</footer>
+<button class="music" id="musicFloat" aria-label="Toggle birthday music">♫ Music: Off</button>
+<script>
+const intro=document.getElementById('intro');
+const confettiBox=document.getElementById('confetti');
+const audio=document.getElementById('birthdayAudio');
+let musicOn=false;
+function makeParticles(){
+ const holder=document.getElementById('introParticles');
+ for(let i=0;i<55;i++){const p=document.createElement('i');p.className='particle';p.style.left=Math.random()*100+'%';p.style.animationDuration=(5+Math.random()*9)+'s';p.style.animationDelay=(-Math.random()*12)+'s';p.style.opacity=.25+Math.random()*.65;holder.appendChild(p)}
+}
+function celebrate(){
+ for(let i=0;i<130;i++){const c=document.createElement('i');c.className='confetti-piece';c.style.left=Math.random()*100+'%';c.style.background=['#e8c77f','#fff0c8','#b98c42','#f7f0e3'][Math.floor(Math.random()*4)];c.style.animationDelay=Math.random()*1.1+'s';c.style.animationDuration=(2.5+Math.random()*2)+'s';c.style.transform=`rotate(${Math.random()*360}deg)`;confettiBox.appendChild(c);setTimeout(()=>c.remove(),5500)}
+}
+document.getElementById('openBtn').addEventListener('click',()=>{intro.classList.add('hide');celebrate();setTimeout(()=>document.getElementById('home').scrollIntoView({behavior:'smooth'}),350)});
+document.getElementById('wishBtn').addEventListener('click',()=>{document.getElementById('wishText').textContent='May your wishes take flight and your year shine with happiness. Happy Birthday, Dad! ❤️';celebrate()});
+async function toggleMusic(){
+ if(!musicOn){try{await audio.play();musicOn=true}catch(e){document.getElementById('wishText').textContent='Please check your internet connection to load the birthday music.'}}
+ else{audio.pause();musicOn=false}
+ const label=musicOn?'♫ Music: On':'♫ Music: Off';
+ document.getElementById('musicBtn').textContent=musicOn?'♫ Pause Birthday Music':'♫ Play Birthday Music';
+ document.getElementById('musicFloat').textContent=label;
+}
+document.getElementById('musicBtn').addEventListener('click',toggleMusic);
+document.getElementById('musicFloat').addEventListener('click',toggleMusic);
+const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+makeParticles();
+</script>
+</body>
+</html>
